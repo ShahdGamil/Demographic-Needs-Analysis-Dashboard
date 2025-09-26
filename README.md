@@ -12,3 +12,18 @@ The dashboard supports **strategic planning and decision-making** by providing a
 - **Interactive visualizations** for deeper insights.  
 - Focused analysis on **housing, education, and demographics**.  
 - Scalable design for multiple countries and regions.  
+
+## 📌 Use Cases
+
+ - Government & Policy Planning
+ - NGO Research & Reports
+ - Business Expansion Strategies
+ - Academic Studies
+
+## 🛠️ Tools & Technologies
+
+- Power BI Desktop
+
+- DAX (Data Analysis Expressions)
+
+- Data Modeling & Relationships
